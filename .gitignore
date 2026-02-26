@@ -1,0 +1,13 @@
+# Qaramliklar
+node_modules/
+
+# Kesh va build fayllari
+.next/
+out/
+build/
+
+# Backend va video tarjima fayllari
+backend/work/
+*.mp4
+*.avi
+*.mkv
