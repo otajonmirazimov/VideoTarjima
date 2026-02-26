@@ -1,3 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchaudio
 fastapi==0.115.0
 uvicorn[standard]==0.32.0
 edge-tts>=7.0.0
