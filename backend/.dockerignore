@@ -1,0 +1,8 @@
+node_modules/
+.next/
+backend/work/
+*.mp4
+*.avi
+*.mkv
+__pycache__/
+.env

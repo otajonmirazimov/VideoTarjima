@@ -1,3 +1,7 @@
+# Maxfiy muhit o'zgaruvchilari
+*.env
+.env
+
 # Qaramliklar
 node_modules/
 
